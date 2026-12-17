@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Розклад і ціни | Спорткомплекс «Старт»</title>
+<meta name="description" content="Розклад секцій та вартість абонементів">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;600&family=Sofia+Sans+Condensed:wght@800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="wrap bar">
+    <a class="logo" href="index.html">Старт</a>
+    <input type="checkbox" id="menu" aria-label="Відкрити меню">
+    <label class="burger" for="menu">Меню</label>
+    <nav class="nav" aria-label="Основна навігація"><a href="index.html">Головна</a><a href="schedule.html" aria-current="page">Розклад і ціни</a><a href="contacts.html">Запис</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<section>
+  <h1>Розклад і ціни</h1>
+  <div class="scroll">
+    <table>
+      <thead><tr><th>Зона</th><th>Пн, Ср, Пт</th><th>Вт, Чт</th><th>Сб, Нд</th></tr></thead>
+      <tbody>
+        <tr id="pool"><th>Басейн</th><td>7:00–21:00</td><td>8:00–21:00</td><td>9:00–18:00</td></tr>
+        <tr id="court"><th>Ігрова зала</th><td>Волейбол 18:00</td><td>Футзал 19:00</td><td>Оренда 10:00–20:00</td></tr>
+        <tr id="gym"><th>Тренажерна</th><td>7:00–22:00</td><td>7:00–22:00</td><td>9:00–20:00</td></tr>
+        <tr id="tennis"><th>Корт</th><td>Секція 16:00</td><td>Оренда 9:00–21:00</td><td>Турніри 11:00</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<section>
+  <h2>Абонементи на місяць</h2>
+  <div class="prices">
+    <article><h3>Одна зона</h3><p class="price">900 ₴</p><p>8 відвідувань обраної зони.</p></article>
+    <article><h3>Студентський</h3><p class="price">700 ₴</p><p>8 відвідувань до 16:00 зі студентським квитком.</p></article>
+    <article class="best"><h3>Усі зони</h3><p class="price">1 600 ₴</p><p>Без обмежень у години роботи.</p></article>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap foot"><span>Спорткомплекс «Старт», 2026</span><span>Щодня з 7:00 до 22:00</span></div>
+</footer>
+</body>
+</html>
